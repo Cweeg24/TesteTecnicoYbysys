@@ -2,12 +2,6 @@
 Teste Técnico Ybysys
 Segmentação por HSV e K-Means
 Por: Caio Weege Moreira
-
- Exemples of cli
- python segment.py --input samples/img5.jpg --method hsv --target blue --show
- python segment.py --input samples/img5.jpg --method kmeans --target green --k 3 --color-space hsv --show
- python segment.py --webcam --method hsv --target green --show
- # Webcam exemple (HSV ONLY)
 '''
 
 #Libraries
